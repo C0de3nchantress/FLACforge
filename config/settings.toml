@@ -1,0 +1,4 @@
+APP_NAME="FLACforge"
+DB_URL=":memory:"
+STORAGE_ROOT="../temp"
+JWT_SECRET=""
